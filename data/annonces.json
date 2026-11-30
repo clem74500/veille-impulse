@@ -596,34 +596,6 @@
   "vu_le": "2026-10-20"
  },
  {
-  "id": "boamp-26-93400",
-  "source": "BOAMP",
-  "titre": "Conception, production et intégration des audiovisuels de l'exposition Sociétés au musée des Confluences (2 lots)",
-  "acheteur": "Musée des Confluences",
-  "lieu": [
-   "69"
-  ],
-  "date_publication": "2026-09-28",
-  "date_limite": "2026-10-30",
-  "type": [
-   "SERVICES"
-  ],
-  "procedure": "Procédure Ouverte",
-  "descripteurs": [
-   "Prestations de services"
-  ],
-  "cpv": [],
-  "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-93400",
-  "score": 50,
-  "raisons": [
-   "audiovisuel",
-   "Rhône / Lyon"
-  ],
-  "exclu": false,
-  "vu_le": "2026-10-20"
- },
- {
   "id": "boamp-26-98038",
   "source": "BOAMP",
   "titre": "REALISATIONS DE VIDEOS POUR LE GHT",
