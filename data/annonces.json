@@ -307,37 +307,6 @@
   "vu_le": "2026-11-25"
  },
  {
-  "id": "ted-678058-2026",
-  "source": "TED",
-  "titre": "France – Production de films et de vidéos à usage pédagogique – CONCEPTION ET REALISATION DE RESSOURCES FORMATIVES NUMERIQUES pour le compte du CNFPT",
-  "acheteur": "CNFPT - Direction de l'achat public",
-  "lieu": [
-   "FR101",
-   "FR101"
-  ],
-  "date_publication": "2026-10-02",
-  "date_limite": "2026-11-02",
-  "type": "Services",
-  "procedure": "cn-standard",
-  "descripteurs": [],
-  "cpv": [
-   "92111100",
-   "92111100",
-   "92111100",
-   "92111100"
-  ],
-  "description": "Outre la conception et la réalisation, la prestation comprend : - des prestations de conception et la réalisation de ces ressources qui s'accompagnent de conseils graphiques et techniques. - des prestations d'assistance technique pour les travaux de reprise de contenus, mises à jour ou travaux divers relatifs à la réalisation de ces ressources - la gestion de la qualité (orthographe, ponctuation, fonctionnalités...) - la gestion de l'espace de travail permettant au CNFPT et au titulaire d'échanger des feedbacks et des documents tout au long des projets, - le transfert des fichiers source vers ",
-  "url": "https://ted.europa.eu/fr/notice/-/detail/678058-2026",
-  "score": 55,
-  "raisons": [
-   "video",
-   "film",
-   "CPV audiovisuel/photo"
-  ],
-  "exclu": false,
-  "vu_le": "2026-10-20"
- },
- {
   "id": "boamp-26-100349",
   "source": "BOAMP",
   "titre": "Affaire n°26A037 - Captation et retransmission des conseils en direct et en différé sur Internet",
