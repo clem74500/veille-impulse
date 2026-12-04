@@ -142,39 +142,6 @@
   "vu_le": "2026-11-16"
  },
  {
-  "id": "ted-722380-2026",
-  "source": "TED",
-  "titre": "France – Services de production de films cinématographique et de vidéos et services connexes – Affaire n°26A037 - Captation et retransmission des conseils en direct et en différé sur Internet",
-  "acheteur": "Chartres Métropole (28)",
-  "lieu": [
-   "FRB02",
-   "FRB02"
-  ],
-  "date_publication": "2026-10-19",
-  "date_limite": "2026-11-03",
-  "type": "Services",
-  "procedure": "cn-standard",
-  "descripteurs": [],
-  "cpv": [
-   "92110000",
-   "92110000",
-   "92111260"
-  ],
-  "description": "La nature et quantité et les besoins sont indiqués dans le cahier des charges.",
-  "url": "https://ted.europa.eu/fr/notice/-/detail/722380-2026",
-  "score": 70,
-  "raisons": [
-   "captation",
-   "video",
-   "film",
-   "retransmission",
-   "CPV audiovisuel/photo",
-   "délai court (5 j)"
-  ],
-  "exclu": false,
-  "vu_le": "2026-10-20"
- },
- {
   "id": "ted-709164-2026",
   "source": "TED",
   "titre": "France – Équipement multimédia – Création et installation d'une salle immersive - Le Pal à Saint Pourçain sur Besbre - Lot n°4 Production multimédia",
@@ -205,6 +172,38 @@
   ],
   "exclu": false,
   "vu_le": "2026-10-20"
+ },
+ {
+  "id": "boamp-26-117391",
+  "source": "BOAMP",
+  "titre": "Captation audiovisuelle, réalisation et diffusion en direct et en différé des manifestations organisées dans l'hémicycle du Département de l'Isère",
+  "acheteur": "Département de l'Isère",
+  "lieu": [
+   "38"
+  ],
+  "date_publication": "2026-12-03",
+  "date_limite": "2027-01-04",
+  "type": [
+   "SERVICES"
+  ],
+  "procedure": "Procédure Adaptée",
+  "descripteurs": [
+   "Audiovisuel",
+   "Evénementiel"
+  ],
+  "cpv": [],
+  "description": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117391",
+  "score": 70,
+  "raisons": [
+   "captation",
+   "audiovisuel",
+   "evenementiel",
+   "diffusion en direct",
+   "Auvergne-Rhône-Alpes"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-04"
  },
  {
   "id": "ted-761518-2026",
@@ -305,35 +304,6 @@
   ],
   "exclu": false,
   "vu_le": "2026-11-25"
- },
- {
-  "id": "boamp-26-100349",
-  "source": "BOAMP",
-  "titre": "Affaire n°26A037 - Captation et retransmission des conseils en direct et en différé sur Internet",
-  "acheteur": "Chartres Métropole (28)",
-  "lieu": [
-   "28"
-  ],
-  "date_publication": "2026-10-17",
-  "date_limite": "2026-11-03",
-  "type": [
-   "SERVICES"
-  ],
-  "procedure": "Procédure Ouverte",
-  "descripteurs": [
-   "Audiovisuel"
-  ],
-  "cpv": [],
-  "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-100349",
-  "score": 55,
-  "raisons": [
-   "captation",
-   "audiovisuel",
-   "retransmission"
-  ],
-  "exclu": false,
-  "vu_le": "2026-10-20"
  },
  {
   "id": "boamp-26-100263",

@@ -1,1 +1,34 @@
-[]
+[
+ {
+  "id": "boamp-26-117391",
+  "source": "BOAMP",
+  "titre": "Captation audiovisuelle, réalisation et diffusion en direct et en différé des manifestations organisées dans l'hémicycle du Département de l'Isère",
+  "acheteur": "Département de l'Isère",
+  "lieu": [
+   "38"
+  ],
+  "date_publication": "2026-12-03",
+  "date_limite": "2027-01-04",
+  "type": [
+   "SERVICES"
+  ],
+  "procedure": "Procédure Adaptée",
+  "descripteurs": [
+   "Audiovisuel",
+   "Evénementiel"
+  ],
+  "cpv": [],
+  "description": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117391",
+  "score": 70,
+  "raisons": [
+   "captation",
+   "audiovisuel",
+   "evenementiel",
+   "diffusion en direct",
+   "Auvergne-Rhône-Alpes"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-04"
+ }
+]
