@@ -40,39 +40,6 @@
   "vu_le": "2026-10-20"
  },
  {
-  "id": "ted-688513-2026",
-  "source": "TED",
-  "titre": "France – Services photographiques – Réalisation de reportages photographiques et de création de contenus pour les réseaux sociaux",
-  "acheteur": "Brest métropole",
-  "lieu": [
-   "FRH02",
-   "FRH02",
-   "FRH02"
-  ],
-  "date_publication": "2026-10-06",
-  "date_limite": "2026-11-06",
-  "type": "Services",
-  "procedure": "cn-standard",
-  "descripteurs": [],
-  "cpv": [
-   "79961000",
-   "79961000",
-   "92111260"
-  ],
-  "description": "Réalisation de reportages photographiques",
-  "url": "https://ted.europa.eu/fr/notice/-/detail/688513-2026",
-  "score": 74,
-  "raisons": [
-   "reportage",
-   "photographi",
-   "photo",
-   "reseaux sociaux",
-   "CPV audiovisuel/photo"
-  ],
-  "exclu": false,
-  "vu_le": "2026-10-20"
- },
- {
   "id": "boamp-26-97833",
   "source": "BOAMP",
   "titre": "Photographies et reportages techniques sur les installations d'éclairage public de la ville de Lyon",
@@ -278,6 +245,35 @@
   "vu_le": "2026-11-26"
  },
  {
+  "id": "boamp-26-117817",
+  "source": "BOAMP",
+  "titre": "Prestations de photographies pour les services de la Métropole de Lyon",
+  "acheteur": "Métropole de Lyon",
+  "lieu": [
+   "69"
+  ],
+  "date_publication": "2026-12-06",
+  "date_limite": "2027-01-14",
+  "type": [
+   "SERVICES"
+  ],
+  "procedure": "Procédure Ouverte",
+  "descripteurs": [
+   "Prestations de services"
+  ],
+  "cpv": [],
+  "description": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117817",
+  "score": 58,
+  "raisons": [
+   "photographi",
+   "photo",
+   "Rhône / Lyon"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-07"
+ },
+ {
   "id": "ted-818376-2026",
   "source": "TED",
   "titre": "France – Services cinématographiques et services vidéo – Production de contenus photos et vidéos et postproduction pour Filieris",
@@ -304,70 +300,6 @@
   ],
   "exclu": false,
   "vu_le": "2026-11-25"
- },
- {
-  "id": "boamp-26-100263",
-  "source": "BOAMP",
-  "titre": "Réalisation de reportages photographiques et vidéos",
-  "acheteur": "Communauté d'Agglomération Sophia Antipolis",
-  "lieu": [
-   "06",
-   "83",
-   "75",
-   "13"
-  ],
-  "date_publication": "2026-10-15",
-  "date_limite": "2026-11-06",
-  "type": [
-   "SERVICES"
-  ],
-  "procedure": "Procédure Ouverte",
-  "descripteurs": [
-   "Vidéo, cinéma"
-  ],
-  "cpv": [],
-  "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-100263",
-  "score": 55,
-  "raisons": [
-   "reportage",
-   "video",
-   "photographi",
-   "photo"
-  ],
-  "exclu": false,
-  "vu_le": "2026-10-20"
- },
- {
-  "id": "boamp-26-95689",
-  "source": "BOAMP",
-  "titre": "Réalisation de reportages photographiques et de création de contenus pour les réseaux sociaux",
-  "acheteur": "Brest métropole",
-  "lieu": [
-   "29"
-  ],
-  "date_publication": "2026-10-06",
-  "date_limite": "2026-11-06",
-  "type": [
-   "SERVICES"
-  ],
-  "procedure": "Procédure Ouverte",
-  "descripteurs": [
-   "Publicité, Communication"
-  ],
-  "cpv": [],
-  "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-95689",
-  "score": 55,
-  "raisons": [
-   "reportage",
-   "photographi",
-   "photo",
-   "reseaux sociaux",
-   "communication"
-  ],
-  "exclu": false,
-  "vu_le": "2026-10-20"
  },
  {
   "id": "boamp-26-98444",
@@ -506,6 +438,50 @@
   "vu_le": "2026-10-26"
  },
  {
+  "id": "ted-848565-2026",
+  "source": "TED",
+  "titre": "France – Services de prestations – Prestations de conseil, de conception et de production en communication numérique",
+  "acheteur": "Conseil départemental Loire Atlantique",
+  "lieu": [
+   "FRG01",
+   "FRG01",
+   "FRG01",
+   "FRG01",
+   "FRG01",
+   "FRG01"
+  ],
+  "date_publication": "2026-12-07",
+  "date_limite": "2027-01-08",
+  "type": "Services",
+  "procedure": "cn-standard",
+  "descripteurs": [],
+  "cpv": [
+   "75310000",
+   "75310000",
+   "75310000",
+   "75310000",
+   "75310000",
+   "75310000",
+   "75310000",
+   "79416200",
+   "72316000",
+   "79822500",
+   "92312211",
+   "92110000"
+  ],
+  "description": "Ce lot comprend des prestations d'audit, de conseil et d'accompagnement en stratégie digitale, éditoriale, de contenus et de réseaux sociaux. Il inclut la veille, l'analyse comparative et l'exploration de nouvelles plateformes et de nouveaux usages. Il couvre également la production de contenus rédactionnels numériques : articles, pages d'info-service, interviews, reportages, dossiers, pour les sites web, les réseaux sociaux ou newsletters du Département",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/848565-2026",
+  "score": 55,
+  "raisons": [
+   "reportage",
+   "reseaux sociaux",
+   "communication",
+   "CPV audiovisuel/photo"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-07"
+ },
+ {
   "id": "boamp-26-99611",
   "source": "BOAMP",
   "titre": "Réalisation de vidéos de communication et de sensibilisation pour le Parc national de La Réunion",
@@ -530,34 +506,6 @@
    "realisation de video",
    "video",
    "communication"
-  ],
-  "exclu": false,
-  "vu_le": "2026-10-20"
- },
- {
-  "id": "boamp-26-98038",
-  "source": "BOAMP",
-  "titre": "REALISATIONS DE VIDEOS POUR LE GHT",
-  "acheteur": "HOSPICES CIVILS DE LYON",
-  "lieu": [
-   "69"
-  ],
-  "date_publication": "2026-10-09",
-  "date_limite": "2026-11-06",
-  "type": [
-   "SERVICES"
-  ],
-  "procedure": "Procédure Ouverte",
-  "descripteurs": [
-   "Vidéo, cinéma"
-  ],
-  "cpv": [],
-  "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-98038",
-  "score": 50,
-  "raisons": [
-   "video",
-   "Rhône / Lyon"
   ],
   "exclu": false,
   "vu_le": "2026-10-20"
@@ -768,35 +716,6 @@
   ],
   "exclu": false,
   "vu_le": "2026-11-16"
- },
- {
-  "id": "boamp-26-94636",
-  "source": "BOAMP",
-  "titre": "Realisation Et Livraison De Reportages Photographiques Professionnels",
-  "acheteur": "Département des Alpes de Haute Provence",
-  "lieu": [
-   "04"
-  ],
-  "date_publication": "2026-10-01",
-  "date_limite": "2026-11-05",
-  "type": [
-   "SERVICES"
-  ],
-  "procedure": "Procédure Ouverte",
-  "descripteurs": [
-   "Prestations de services"
-  ],
-  "cpv": [],
-  "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-94636",
-  "score": 48,
-  "raisons": [
-   "reportage",
-   "photographi",
-   "photo"
-  ],
-  "exclu": false,
-  "vu_le": "2026-10-20"
  },
  {
   "id": "boamp-26-101083",

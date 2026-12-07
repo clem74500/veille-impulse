@@ -1,34 +1,75 @@
 [
  {
-  "id": "boamp-26-117391",
+  "id": "boamp-26-117817",
   "source": "BOAMP",
-  "titre": "Captation audiovisuelle, réalisation et diffusion en direct et en différé des manifestations organisées dans l'hémicycle du Département de l'Isère",
-  "acheteur": "Département de l'Isère",
+  "titre": "Prestations de photographies pour les services de la Métropole de Lyon",
+  "acheteur": "Métropole de Lyon",
   "lieu": [
-   "38"
+   "69"
   ],
-  "date_publication": "2026-12-03",
-  "date_limite": "2027-01-04",
+  "date_publication": "2026-12-06",
+  "date_limite": "2027-01-14",
   "type": [
    "SERVICES"
   ],
-  "procedure": "Procédure Adaptée",
+  "procedure": "Procédure Ouverte",
   "descripteurs": [
-   "Audiovisuel",
-   "Evénementiel"
+   "Prestations de services"
   ],
   "cpv": [],
   "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117391",
-  "score": 70,
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117817",
+  "score": 58,
   "raisons": [
-   "captation",
-   "audiovisuel",
-   "evenementiel",
-   "diffusion en direct",
-   "Auvergne-Rhône-Alpes"
+   "photographi",
+   "photo",
+   "Rhône / Lyon"
   ],
   "exclu": false,
-  "vu_le": "2026-12-04"
+  "vu_le": "2026-12-07"
+ },
+ {
+  "id": "ted-848565-2026",
+  "source": "TED",
+  "titre": "France – Services de prestations – Prestations de conseil, de conception et de production en communication numérique",
+  "acheteur": "Conseil départemental Loire Atlantique",
+  "lieu": [
+   "FRG01",
+   "FRG01",
+   "FRG01",
+   "FRG01",
+   "FRG01",
+   "FRG01"
+  ],
+  "date_publication": "2026-12-07",
+  "date_limite": "2027-01-08",
+  "type": "Services",
+  "procedure": "cn-standard",
+  "descripteurs": [],
+  "cpv": [
+   "75310000",
+   "75310000",
+   "75310000",
+   "75310000",
+   "75310000",
+   "75310000",
+   "75310000",
+   "79416200",
+   "72316000",
+   "79822500",
+   "92312211",
+   "92110000"
+  ],
+  "description": "Ce lot comprend des prestations d'audit, de conseil et d'accompagnement en stratégie digitale, éditoriale, de contenus et de réseaux sociaux. Il inclut la veille, l'analyse comparative et l'exploration de nouvelles plateformes et de nouveaux usages. Il couvre également la production de contenus rédactionnels numériques : articles, pages d'info-service, interviews, reportages, dossiers, pour les sites web, les réseaux sociaux ou newsletters du Département",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/848565-2026",
+  "score": 55,
+  "raisons": [
+   "reportage",
+   "reseaux sociaux",
+   "communication",
+   "CPV audiovisuel/photo"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-07"
  }
 ]
