@@ -1,75 +1,99 @@
 [
  {
-  "id": "boamp-26-117817",
-  "source": "BOAMP",
-  "titre": "Prestations de photographies pour les services de la Métropole de Lyon",
+  "id": "ted-851441-2026",
+  "source": "TED",
+  "titre": "France – Services photographiques – Prestations de photographies pour les services de la Métropole de Lyon",
   "acheteur": "Métropole de Lyon",
   "lieu": [
-   "69"
+   "FRK26",
+   "FRK26",
+   "FRK26"
   ],
-  "date_publication": "2026-12-06",
+  "date_publication": "2026-12-08",
   "date_limite": "2027-01-14",
-  "type": [
-   "SERVICES"
-  ],
-  "procedure": "Procédure Ouverte",
-  "descripteurs": [
-   "Prestations de services"
-  ],
-  "cpv": [],
-  "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117817",
-  "score": 58,
-  "raisons": [
-   "photographi",
-   "photo",
-   "Rhône / Lyon"
-  ],
-  "exclu": false,
-  "vu_le": "2026-12-07"
- },
- {
-  "id": "ted-848565-2026",
-  "source": "TED",
-  "titre": "France – Services de prestations – Prestations de conseil, de conception et de production en communication numérique",
-  "acheteur": "Conseil départemental Loire Atlantique",
-  "lieu": [
-   "FRG01",
-   "FRG01",
-   "FRG01",
-   "FRG01",
-   "FRG01",
-   "FRG01"
-  ],
-  "date_publication": "2026-12-07",
-  "date_limite": "2027-01-08",
   "type": "Services",
   "procedure": "cn-standard",
   "descripteurs": [],
   "cpv": [
-   "75310000",
-   "75310000",
-   "75310000",
-   "75310000",
-   "75310000",
-   "75310000",
-   "75310000",
-   "79416200",
-   "72316000",
-   "79822500",
-   "92312211",
-   "92110000"
+   "79961000",
+   "79961000",
+   "79961000",
+   "79961000",
+   "79961000",
+   "79961000"
   ],
-  "description": "Ce lot comprend des prestations d'audit, de conseil et d'accompagnement en stratégie digitale, éditoriale, de contenus et de réseaux sociaux. Il inclut la veille, l'analyse comparative et l'exploration de nouvelles plateformes et de nouveaux usages. Il couvre également la production de contenus rédactionnels numériques : articles, pages d'info-service, interviews, reportages, dossiers, pour les sites web, les réseaux sociaux ou newsletters du Département",
-  "url": "https://ted.europa.eu/fr/notice/-/detail/848565-2026",
-  "score": 55,
+  "description": "LOT N°1 : Photos reportages",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/851441-2026",
+  "score": 93,
   "raisons": [
    "reportage",
-   "reseaux sociaux",
-   "communication",
+   "photographi",
+   "photo",
+   "CPV audiovisuel/photo",
+   "Rhône / Lyon"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-08"
+ },
+ {
+  "id": "ted-852273-2026",
+  "source": "TED",
+  "titre": "France – Production de vidéos d'information – Conception et production de parcours spécifiques pour le guide numérique du musée de l’Armée",
+  "acheteur": "EPA / Musée de l'Armée",
+  "lieu": [
+   "FR101",
+   "FR101",
+   "FR101"
+  ],
+  "date_publication": "2026-12-08",
+  "date_limite": "2027-01-14",
+  "type": "Services",
+  "procedure": "cn-standard",
+  "descripteurs": [],
+  "cpv": [
+   "92111260",
+   "92111260",
+   "92111260"
+  ],
+  "description": "Le présent marché a pour objet la conception et la réalisation d’un parcours destiné aux familles.",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/852273-2026",
+  "score": 70,
+  "raisons": [
+   "production de video",
+   "video",
    "CPV audiovisuel/photo"
   ],
   "exclu": false,
-  "vu_le": "2026-12-07"
+  "vu_le": "2026-12-08"
+ },
+ {
+  "id": "boamp-26-118478",
+  "source": "BOAMP",
+  "titre": "Réalisation de reportages photographiques pour les supports de communication",
+  "acheteur": "GRAND POITIERS CENTRALE D'ACHATS",
+  "lieu": [
+   "86"
+  ],
+  "date_publication": "2026-12-08",
+  "date_limite": "2027-02-01",
+  "type": [
+   "SERVICES"
+  ],
+  "procedure": "Procédure Adaptée",
+  "descripteurs": [
+   "Publicité, Communication"
+  ],
+  "cpv": [],
+  "description": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118478",
+  "score": 52,
+  "raisons": [
+   "reportage",
+   "photographi",
+   "photo",
+   "communication"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-08"
  }
 ]
