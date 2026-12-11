@@ -36,6 +36,35 @@
   "vu_le": "2026-12-08"
  },
  {
+  "id": "ted-864074-2026",
+  "source": "TED",
+  "titre": "France – Services photographiques – Marché de prestations de services de réalisation de reportages photographiques de communication et de promotion",
+  "acheteur": "1001 VIES HABITAT",
+  "lieu": [],
+  "date_publication": "2026-12-11",
+  "date_limite": "2027-01-14",
+  "type": "Services",
+  "procedure": "cn-standard",
+  "descripteurs": [],
+  "cpv": [
+   "79961000",
+   "79961000",
+   "79961000"
+  ],
+  "description": "Réalisation de reportages photographiques de communication et de promotion - Reportages photographiques patrimoine et environnement urbain",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/864074-2026",
+  "score": 77,
+  "raisons": [
+   "reportage",
+   "photographi",
+   "photo",
+   "communication",
+   "CPV audiovisuel/photo"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-11"
+ },
+ {
   "id": "boamp-26-110723",
   "source": "BOAMP",
   "titre": "Marché d'interprétation et de réalisation d'auscultations, de vidéoscopie/photographie depuis la surface et de géoréférencement de vides souterrains en France métropolitaine (y com",
@@ -744,33 +773,33 @@
   "vu_le": "2026-11-16"
  },
  {
-  "id": "boamp-26-101083",
+  "id": "boamp-26-119926",
   "source": "BOAMP",
-  "titre": "Accord-cadre de services à bons de commande et à marchés subséquents pour la réalisation de reportages photographiques - 2 Lots",
-  "acheteur": "Conseil Départemental du Nord",
+  "titre": "Accord-cadre à bons de commande pour des productions audiovisuelles et photographiques pour la Communauté de communes Pays de Forcalquier - Montagne de Lure et la ville de Forcalqu",
+  "acheteur": "Communauté de communes Pays de Forcalquier-Montagne de Lure",
   "lieu": [
-   "59"
+   "04"
   ],
-  "date_publication": "2026-10-16",
-  "date_limite": "2026-11-10",
+  "date_publication": "2026-12-11",
+  "date_limite": "2027-01-19",
   "type": [
    "SERVICES"
   ],
   "procedure": "Procédure Ouverte",
   "descripteurs": [
-   "Prestations de services"
+   "Audiovisuel"
   ],
   "cpv": [],
   "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101083",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119926",
   "score": 48,
   "raisons": [
-   "reportage",
+   "audiovisuel",
    "photographi",
    "photo"
   ],
   "exclu": false,
-  "vu_le": "2026-10-20"
+  "vu_le": "2026-12-11"
  },
  {
   "id": "boamp-26-106932",
