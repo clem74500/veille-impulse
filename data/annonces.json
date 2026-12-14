@@ -198,6 +198,39 @@
   "vu_le": "2026-12-08"
  },
  {
+  "id": "ted-868277-2026",
+  "source": "TED",
+  "titre": "France – Services de production de films cinématographique et de vidéos et services connexes – Prestation de conception et réalisation de podcast pour le compte du département des Hauts-de-Seine",
+  "acheteur": "Département des Hauts-de-Seine",
+  "lieu": [
+   "FR105",
+   "FR105"
+  ],
+  "date_publication": "2026-12-14",
+  "date_limite": "2027-01-19",
+  "type": "Services",
+  "procedure": "cn-standard",
+  "descripteurs": [],
+  "cpv": [
+   "92110000",
+   "92110000",
+   "92110000",
+   "92110000"
+  ],
+  "description": "Le Département des Hauts-de-Seine souhaite développer cette pratique de diffusion des spots audio (ou communément appelé podcast) auprès de ses différents publics. L'objectif principal de la démarche réside dans la volonté de mettre à disposition des expériences immersives au travers desquelles les politiques départementales seront valorisées. Ces enregistrements audio pourront être accessibles en ligne sur les différents supports de communication (site internet, réseaux sociaux, …) et téléchargeables sur des plateformes de diffusion",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/868277-2026",
+  "score": 65,
+  "raisons": [
+   "video",
+   "film",
+   "reseaux sociaux",
+   "communication",
+   "CPV audiovisuel/photo"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-14"
+ },
+ {
   "id": "ted-761518-2026",
   "source": "TED",
   "titre": "France – Services de production de films cinématographique et de vidéos et services connexes – Restauration, numérisation et sauvegarde de films cinématographiques et prestations associées",
@@ -325,36 +358,6 @@
   ],
   "exclu": false,
   "vu_le": "2026-11-25"
- },
- {
-  "id": "boamp-26-98444",
-  "source": "BOAMP",
-  "titre": "Accord-cadre alloti relatif aux prestations de prises de vue et de reportages photographiques pour le musée du quai Branly - Jacques Chirac",
-  "acheteur": "MUSEE DU QUAI BRANLY - JACQUES CHIRAC",
-  "lieu": [
-   "75"
-  ],
-  "date_publication": "2026-10-13",
-  "date_limite": "2026-11-13",
-  "type": [
-   "SERVICES"
-  ],
-  "procedure": "Procédure Ouverte",
-  "descripteurs": [
-   "Prestations de services"
-  ],
-  "cpv": [],
-  "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-98444",
-  "score": 55,
-  "raisons": [
-   "prises de vue",
-   "reportage",
-   "photographi",
-   "photo"
-  ],
-  "exclu": false,
-  "vu_le": "2026-10-20"
  },
  {
   "id": "boamp-26-101414",
@@ -505,6 +508,35 @@
   ],
   "exclu": false,
   "vu_le": "2026-12-07"
+ },
+ {
+  "id": "boamp-26-120632",
+  "source": "BOAMP",
+  "titre": "ACCORD-CADRE RELATIF A LA REALISATION DE VIDEOS ET DE MONTAGES VIDEO POUR L'INSTITUT IMAGINE",
+  "acheteur": "Institut des maladies génétiques Imagine",
+  "lieu": [
+   "75"
+  ],
+  "date_publication": "2026-12-14",
+  "date_limite": "2027-01-18",
+  "type": [
+   "SERVICES"
+  ],
+  "procedure": "Procédure Ouverte",
+  "descripteurs": [
+   "Prestations de services"
+  ],
+  "cpv": [],
+  "description": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120632",
+  "score": 55,
+  "raisons": [
+   "realisation de video",
+   "video",
+   "montage"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-14"
  },
  {
   "id": "boamp-26-99611",
@@ -800,37 +832,6 @@
   ],
   "exclu": false,
   "vu_le": "2026-12-11"
- },
- {
-  "id": "boamp-26-106932",
-  "source": "BOAMP",
-  "titre": "Accord-cadre alloti relatif aux prestations de prises de vue et de reportages photographiques pour le musée du quai Branly - Jacques Chirac",
-  "acheteur": "MUSEE DU QUAI BRANLY - JACQUES CHIRAC",
-  "lieu": [
-   "75"
-  ],
-  "date_publication": "2026-11-05",
-  "date_limite": "2026-11-13",
-  "type": [
-   "SERVICES"
-  ],
-  "procedure": "Procédure Ouverte",
-  "descripteurs": [
-   "Prestations de services"
-  ],
-  "cpv": [],
-  "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106932",
-  "score": 45,
-  "raisons": [
-   "prises de vue",
-   "reportage",
-   "photographi",
-   "photo",
-   "délai très court (0 j)"
-  ],
-  "exclu": false,
-  "vu_le": "2026-11-05"
  },
  {
   "id": "boamp-26-107471",
