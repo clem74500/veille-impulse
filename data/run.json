@@ -1,11 +1,11 @@
 {
- "date": "2026-12-16T00:42:58+00:00",
+ "date": "2026-12-16T15:37:23+00:00",
  "depuis": "2026-12-06",
  "sources": {
-  "BOAMP": 33,
+  "BOAMP": 34,
   "TED": 11
  },
  "erreurs": [],
- "nouvelles": 4,
+ "nouvelles": 0,
  "total_suivies": 31
 }
