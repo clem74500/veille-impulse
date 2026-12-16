@@ -1,64 +1,123 @@
 [
  {
-  "id": "ted-868277-2026",
+  "id": "ted-872510-2026",
   "source": "TED",
-  "titre": "France – Services de production de films cinématographique et de vidéos et services connexes – Prestation de conception et réalisation de podcast pour le compte du département des Hauts-de-Seine",
-  "acheteur": "Département des Hauts-de-Seine",
+  "titre": "France – Services de production cinématographique et vidéo – Projet PULSE - Production audiovisuelle de la Galerie et des médias associés",
+  "acheteur": "CAP SCIENCES",
   "lieu": [
-   "FR105",
-   "FR105"
+   "FRI12",
+   "FRI12"
   ],
-  "date_publication": "2026-12-14",
-  "date_limite": "2027-01-19",
+  "date_publication": "2026-12-16",
+  "date_limite": "2027-01-15",
+  "type": "Services",
+  "procedure": "cn-social",
+  "descripteurs": [],
+  "cpv": [
+   "92111000",
+   "92111000",
+   "92100000"
+  ],
+  "description": "PULSE est un spectacle immersif itinérant prenant place dans un décor muséal. Conçu pour s’adapter à des espaces variés d’environ 60 m² (camions aménagés, salles de spectacle, musées…). Il recrée fidèlement l’atmosphère d’une galerie classique des Beaux-Arts où sont exposées des reproductions de tableaux célèbres. Durant la représentation, ces œuvres prennent vie et dialoguent pour proposer une réflexion sur les énergies, le progrès et leur impact sur notre qualité de vie. L'objet du marché porte sur la production audiovisuelle de 12 vidéos (maximum) qui composeront un show de 10 minutes envir",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/872510-2026",
+  "score": 75,
+  "raisons": [
+   "production audiovisuelle",
+   "video",
+   "audiovisuel",
+   "CPV audiovisuel/photo"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-16"
+ },
+ {
+  "id": "ted-869878-2026",
+  "source": "TED",
+  "titre": "France – Services de production de films cinématographique et de vidéos et services connexes – PRESTATIONS DE REPORTAGES VIDEOS POUR LE COMPTE DE LA CHAMBRE DE METIERS ET DE L'ARTISANAT DE LA REGION PROVENCE-ALPES-COTE D'AZUR (CMAR PACA)",
+  "acheteur": "CMAR PACA",
+  "lieu": [
+   "FRL04",
+   "FRL04"
+  ],
+  "date_publication": "2026-12-15",
+  "date_limite": "2027-01-20",
+  "type": "Services",
+  "procedure": "cn-social",
+  "descripteurs": [],
+  "cpv": [
+   "92110000",
+   "92110000"
+  ],
+  "description": "L’accord cadre porte sur la réalisation de reportages vidéos pour les besoins de la Chambre de métiers et de l’artisanat de région Provence Alpes Côte d’Azur (CMAR PACA), et notamment sur les actions suivantes (liste non exhaustive) : - Captations sur des manifestations institutionnelles, évènements publics, cérémonies officielles, salons ouverts au public, réceptions, - Réalisations de courts reportages, - Réalisation d’interviews, portraits. L'accord cadre fait l'objet d'un lot unique. Le présent accord cadre est passé selon la procédure formalisée. Il s’agit d’un appel d’offres ou-vert, con",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/869878-2026",
+  "score": 75,
+  "raisons": [
+   "captation",
+   "reportage",
+   "video",
+   "film",
+   "CPV audiovisuel/photo"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-16"
+ },
+ {
+  "id": "ted-868862-2026",
+  "source": "TED",
+  "titre": "France – Services photographiques – Réalisation de reportages et portraits photographiques pour l'Onisep",
+  "acheteur": "Onisep",
+  "lieu": [
+   "FR102",
+   "FR102"
+  ],
+  "date_publication": "2026-12-15",
+  "date_limite": "2027-01-12",
   "type": "Services",
   "procedure": "cn-standard",
   "descripteurs": [],
   "cpv": [
-   "92110000",
-   "92110000",
-   "92110000",
-   "92110000"
+   "79961000",
+   "79961000"
   ],
-  "description": "Le Département des Hauts-de-Seine souhaite développer cette pratique de diffusion des spots audio (ou communément appelé podcast) auprès de ses différents publics. L'objectif principal de la démarche réside dans la volonté de mettre à disposition des expériences immersives au travers desquelles les politiques départementales seront valorisées. Ces enregistrements audio pourront être accessibles en ligne sur les différents supports de communication (site internet, réseaux sociaux, …) et téléchargeables sur des plateformes de diffusion",
-  "url": "https://ted.europa.eu/fr/notice/-/detail/868277-2026",
-  "score": 65,
+  "description": "Prestations de reportages et portraits photographiques pour l'Onisep",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/868862-2026",
+  "score": 68,
   "raisons": [
-   "video",
-   "film",
-   "reseaux sociaux",
-   "communication",
+   "reportage",
+   "photographi",
+   "photo",
    "CPV audiovisuel/photo"
   ],
   "exclu": false,
-  "vu_le": "2026-12-14"
+  "vu_le": "2026-12-16"
  },
  {
-  "id": "boamp-26-120632",
+  "id": "boamp-26-120860",
   "source": "BOAMP",
-  "titre": "ACCORD-CADRE RELATIF A LA REALISATION DE VIDEOS ET DE MONTAGES VIDEO POUR L'INSTITUT IMAGINE",
-  "acheteur": "Institut des maladies génétiques Imagine",
+  "titre": "PRESTATIONS DE PRISES DE VUE AUDIOVISUELLES POUR LA VILLE DE TERVILLE",
+  "acheteur": "COMMUNE DE TERVILLE",
   "lieu": [
-   "75"
+   "57"
   ],
-  "date_publication": "2026-12-14",
-  "date_limite": "2027-01-18",
+  "date_publication": "2026-12-15",
+  "date_limite": "2027-01-12",
   "type": [
    "SERVICES"
   ],
-  "procedure": "Procédure Ouverte",
+  "procedure": "Procédure Adaptée",
   "descripteurs": [
-   "Prestations de services"
+   "Vidéo, cinéma"
   ],
   "cpv": [],
   "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120632",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120860",
   "score": 55,
   "raisons": [
-   "realisation de video",
+   "prises de vue",
    "video",
-   "montage"
+   "audiovisuel"
   ],
   "exclu": false,
-  "vu_le": "2026-12-14"
+  "vu_le": "2026-12-16"
  }
 ]
