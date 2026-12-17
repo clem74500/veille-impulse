@@ -165,38 +165,6 @@
   "vu_le": "2026-11-16"
  },
  {
-  "id": "ted-709164-2026",
-  "source": "TED",
-  "titre": "France – Équipement multimédia – Création et installation d'une salle immersive - Le Pal à Saint Pourçain sur Besbre - Lot n°4 Production multimédia",
-  "acheteur": "DEPARTEMENT DE L'ALLIER",
-  "lieu": [
-   "FRK11",
-   "FRK11"
-  ],
-  "date_publication": "2026-10-14",
-  "date_limite": "2026-11-16",
-  "type": "Services",
-  "procedure": "cn-standard",
-  "descripteurs": [],
-  "cpv": [
-   "32322000",
-   "32322000",
-   "32322000",
-   "92111200"
-  ],
-  "description": "Lot n°4 - Production multimédia - Code CPV 92111200-4 - Productions de films et de vidéos publicitaires, de propagande et d'information",
-  "url": "https://ted.europa.eu/fr/notice/-/detail/709164-2026",
-  "score": 70,
-  "raisons": [
-   "video",
-   "film",
-   "CPV audiovisuel/photo",
-   "Auvergne-Rhône-Alpes"
-  ],
-  "exclu": false,
-  "vu_le": "2026-10-20"
- },
- {
   "id": "boamp-26-117391",
   "source": "BOAMP",
   "titre": "Captation audiovisuelle, réalisation et diffusion en direct et en différé des manifestations organisées dans l'hémicycle du Département de l'Isère",
@@ -658,35 +626,6 @@
   ],
   "exclu": false,
   "vu_le": "2026-12-14"
- },
- {
-  "id": "boamp-26-99611",
-  "source": "BOAMP",
-  "titre": "Réalisation de vidéos de communication et de sensibilisation pour le Parc national de La Réunion",
-  "acheteur": "PNR 974",
-  "lieu": [
-   "974"
-  ],
-  "date_publication": "2026-10-14",
-  "date_limite": "2026-11-16",
-  "type": [
-   "SERVICES"
-  ],
-  "procedure": "Procédure Ouverte",
-  "descripteurs": [
-   "Vidéo, cinéma"
-  ],
-  "cpv": [],
-  "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-99611",
-  "score": 54,
-  "raisons": [
-   "realisation de video",
-   "video",
-   "communication"
-  ],
-  "exclu": false,
-  "vu_le": "2026-10-20"
  },
  {
   "id": "boamp-26-118478",
