@@ -804,6 +804,42 @@
   "vu_le": "2026-12-01"
  },
  {
+  "id": "boamp-26-122522",
+  "source": "BOAMP",
+  "titre": "Le présent marché a pour objet la production annuelle d’une œuvre audiovisuelle consacrée aux variations de référence proposées par le ministère de la Culture au titre des épreuves de danse.",
+  "acheteur": "MINISTERE DE LA CULTURE",
+  "lieu": [
+   "60",
+   "69",
+   "75",
+   "78",
+   "91",
+   "92",
+   "93",
+   "94",
+   "95"
+  ],
+  "date_publication": "2026-12-17",
+  "date_limite": "2027-01-16",
+  "type": [
+   "SERVICES"
+  ],
+  "procedure": "Procédure Ouverte",
+  "descripteurs": [
+   "Audiovisuel"
+  ],
+  "cpv": [],
+  "description": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122522",
+  "score": 50,
+  "raisons": [
+   "audiovisuel",
+   "Rhône / Lyon"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-18"
+ },
+ {
   "id": "boamp-26-93272",
   "source": "BOAMP",
   "titre": "Mise en récit et réalisation de vidéos sur le déploiement d'un projet de transformation managériale",
@@ -834,6 +870,35 @@
   ],
   "exclu": false,
   "vu_le": "2026-10-20"
+ },
+ {
+  "id": "boamp-26-122057",
+  "source": "BOAMP",
+  "titre": "ACCORD-CADRE RELATIF A LA REALISATION DE VIDEOS ET DE MONTAGES VIDEO POUR L'INSTITUT IMAGINE",
+  "acheteur": "Institut des maladies génétiques Imagine",
+  "lieu": [
+   "75"
+  ],
+  "date_publication": "2026-12-17",
+  "date_limite": null,
+  "type": [
+   "SERVICES"
+  ],
+  "procedure": "Procédure NC",
+  "descripteurs": [
+   "Prestations de services"
+  ],
+  "cpv": [],
+  "description": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122057",
+  "score": 50,
+  "raisons": [
+   "realisation de video",
+   "video",
+   "montage"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-18"
  },
  {
   "id": "boamp-26-110938",
