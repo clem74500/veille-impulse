@@ -658,6 +658,42 @@
   "vu_le": "2026-12-08"
  },
  {
+  "id": "ted-887338-2026",
+  "source": "TED",
+  "titre": "France – Services photographiques – Marché production photographique pour EDF et ses filiales françaises",
+  "acheteur": "EDF SA",
+  "lieu": [
+   "FRZZZ",
+   "FRZZZ"
+  ],
+  "date_publication": "2026-12-21",
+  "date_limite": null,
+  "type": "Services",
+  "procedure": "cn-standard",
+  "descripteurs": [],
+  "cpv": [
+   "79961000",
+   "79961350",
+   "79961200",
+   "79963000",
+   "79961000",
+   "79961000",
+   "79962000",
+   "79962000"
+  ],
+  "description": "EDF souhaite acheter une prestation de production d’images fixes qui devra faire émerger une ligne éditoriale photographique forte et moderne, reconnaissable, et attribuable à EDF, et à son positionnement de marque « Vivre mieux dans un monde électrique », quel que soit le canal où ce contenu est diffusé, sur les segments suivants: - Les photos d’actualités et d’évènements - Les portraits des dirigeants - Les photos de communication marketing de type \"life style” - Les photos patrimoniales",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/887338-2026",
+  "score": 52,
+  "raisons": [
+   "photographi",
+   "photo",
+   "communication",
+   "CPV audiovisuel/photo"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-21"
+ },
+ {
   "id": "boamp-26-104448",
   "source": "BOAMP",
   "titre": "Réalisation d'un film documentaire sur l'histoire ferroviaire de la Montagne Bourbonnaise",

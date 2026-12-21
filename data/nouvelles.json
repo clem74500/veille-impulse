@@ -1,67 +1,38 @@
 [
  {
-  "id": "boamp-26-122522",
-  "source": "BOAMP",
-  "titre": "Le présent marché a pour objet la production annuelle d’une œuvre audiovisuelle consacrée aux variations de référence proposées par le ministère de la Culture au titre des épreuves de danse.",
-  "acheteur": "MINISTERE DE LA CULTURE",
+  "id": "ted-887338-2026",
+  "source": "TED",
+  "titre": "France – Services photographiques – Marché production photographique pour EDF et ses filiales françaises",
+  "acheteur": "EDF SA",
   "lieu": [
-   "60",
-   "69",
-   "75",
-   "78",
-   "91",
-   "92",
-   "93",
-   "94",
-   "95"
+   "FRZZZ",
+   "FRZZZ"
   ],
-  "date_publication": "2026-12-17",
-  "date_limite": "2027-01-16",
-  "type": [
-   "SERVICES"
-  ],
-  "procedure": "Procédure Ouverte",
-  "descripteurs": [
-   "Audiovisuel"
-  ],
-  "cpv": [],
-  "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122522",
-  "score": 50,
-  "raisons": [
-   "audiovisuel",
-   "Rhône / Lyon"
-  ],
-  "exclu": false,
-  "vu_le": "2026-12-18"
- },
- {
-  "id": "boamp-26-122057",
-  "source": "BOAMP",
-  "titre": "ACCORD-CADRE RELATIF A LA REALISATION DE VIDEOS ET DE MONTAGES VIDEO POUR L'INSTITUT IMAGINE",
-  "acheteur": "Institut des maladies génétiques Imagine",
-  "lieu": [
-   "75"
-  ],
-  "date_publication": "2026-12-17",
+  "date_publication": "2026-12-21",
   "date_limite": null,
-  "type": [
-   "SERVICES"
+  "type": "Services",
+  "procedure": "cn-standard",
+  "descripteurs": [],
+  "cpv": [
+   "79961000",
+   "79961350",
+   "79961200",
+   "79963000",
+   "79961000",
+   "79961000",
+   "79962000",
+   "79962000"
   ],
-  "procedure": "Procédure NC",
-  "descripteurs": [
-   "Prestations de services"
-  ],
-  "cpv": [],
-  "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122057",
-  "score": 50,
+  "description": "EDF souhaite acheter une prestation de production d’images fixes qui devra faire émerger une ligne éditoriale photographique forte et moderne, reconnaissable, et attribuable à EDF, et à son positionnement de marque « Vivre mieux dans un monde électrique », quel que soit le canal où ce contenu est diffusé, sur les segments suivants: - Les photos d’actualités et d’évènements - Les portraits des dirigeants - Les photos de communication marketing de type \"life style” - Les photos patrimoniales",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/887338-2026",
+  "score": 52,
   "raisons": [
-   "realisation de video",
-   "video",
-   "montage"
+   "photographi",
+   "photo",
+   "communication",
+   "CPV audiovisuel/photo"
   ],
   "exclu": false,
-  "vu_le": "2026-12-18"
+  "vu_le": "2026-12-21"
  }
 ]
