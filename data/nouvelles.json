@@ -1,38 +1,45 @@
 [
  {
-  "id": "ted-887338-2026",
+  "id": "ted-893327-2026",
   "source": "TED",
-  "titre": "France – Services photographiques – Marché production photographique pour EDF et ses filiales françaises",
-  "acheteur": "EDF SA",
+  "titre": "France – Services de production de films cinématographique et de vidéos et services connexes – Production audiovisuelle, photographique et motion design",
+  "acheteur": "COMITE D'ORGANISATION DES JEUX OLYMPIQUES ET PARALYMPIQUES D'HIVER DES ALPES FRANCAISES 2030",
   "lieu": [
-   "FRZZZ",
-   "FRZZZ"
+   "FRK26",
+   "FRK26",
+   "FRK26",
+   "FRK26",
+   "FRK26",
+   "FRK26"
   ],
-  "date_publication": "2026-12-21",
-  "date_limite": null,
+  "date_publication": "2026-12-22",
+  "date_limite": "2027-01-20",
   "type": "Services",
   "procedure": "cn-standard",
   "descripteurs": [],
   "cpv": [
-   "79961000",
-   "79961350",
-   "79961200",
-   "79963000",
+   "92110000",
+   "92111200",
    "79961000",
    "79961000",
-   "79962000",
-   "79962000"
+   "92111000",
+   "92111000"
   ],
-  "description": "EDF souhaite acheter une prestation de production d’images fixes qui devra faire émerger une ligne éditoriale photographique forte et moderne, reconnaissable, et attribuable à EDF, et à son positionnement de marque « Vivre mieux dans un monde électrique », quel que soit le canal où ce contenu est diffusé, sur les segments suivants: - Les photos d’actualités et d’évènements - Les portraits des dirigeants - Les photos de communication marketing de type \"life style” - Les photos patrimoniales",
-  "url": "https://ted.europa.eu/fr/notice/-/detail/887338-2026",
-  "score": 52,
+  "description": "Production de films",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/893327-2026",
+  "score": 100,
   "raisons": [
+   "production audiovisuelle",
+   "motion design",
+   "video",
+   "audiovisuel",
    "photographi",
    "photo",
-   "communication",
-   "CPV audiovisuel/photo"
+   "film",
+   "CPV audiovisuel/photo",
+   "Rhône / Lyon"
   ],
   "exclu": false,
-  "vu_le": "2026-12-21"
+  "vu_le": "2026-12-22"
  }
 ]
