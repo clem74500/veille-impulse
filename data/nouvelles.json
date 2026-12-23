@@ -1,45 +1,31 @@
 [
  {
-  "id": "ted-893327-2026",
-  "source": "TED",
-  "titre": "France – Services de production de films cinématographique et de vidéos et services connexes – Production audiovisuelle, photographique et motion design",
-  "acheteur": "COMITE D'ORGANISATION DES JEUX OLYMPIQUES ET PARALYMPIQUES D'HIVER DES ALPES FRANCAISES 2030",
+  "id": "boamp-26-123850",
+  "source": "BOAMP",
+  "titre": "Accord-cadre relatif à la modernisation du système central vidéo du réseau TCL de surface",
+  "acheteur": "SYTRAL Mobilités - TRANSPORT",
   "lieu": [
-   "FRK26",
-   "FRK26",
-   "FRK26",
-   "FRK26",
-   "FRK26",
-   "FRK26"
+   "69"
   ],
-  "date_publication": "2026-12-22",
-  "date_limite": "2027-01-20",
-  "type": "Services",
-  "procedure": "cn-standard",
-  "descripteurs": [],
-  "cpv": [
-   "92110000",
-   "92111200",
-   "79961000",
-   "79961000",
-   "92111000",
-   "92111000"
+  "date_publication": "2026-12-23",
+  "date_limite": null,
+  "type": [
+   "FOURNITURES"
   ],
-  "description": "Production de films",
-  "url": "https://ted.europa.eu/fr/notice/-/detail/893327-2026",
-  "score": 100,
+  "procedure": "Procédure Négociée",
+  "descripteurs": [
+   "Informatique (matériel)",
+   "Vidéo, cinéma"
+  ],
+  "cpv": [],
+  "description": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123850",
+  "score": 45,
   "raisons": [
-   "production audiovisuelle",
-   "motion design",
    "video",
-   "audiovisuel",
-   "photographi",
-   "photo",
-   "film",
-   "CPV audiovisuel/photo",
    "Rhône / Lyon"
   ],
   "exclu": false,
-  "vu_le": "2026-12-22"
+  "vu_le": "2026-12-23"
  }
 ]

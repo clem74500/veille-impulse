@@ -1065,5 +1065,34 @@
   ],
   "exclu": false,
   "vu_le": "2026-11-06"
+ },
+ {
+  "id": "boamp-26-123850",
+  "source": "BOAMP",
+  "titre": "Accord-cadre relatif à la modernisation du système central vidéo du réseau TCL de surface",
+  "acheteur": "SYTRAL Mobilités - TRANSPORT",
+  "lieu": [
+   "69"
+  ],
+  "date_publication": "2026-12-23",
+  "date_limite": null,
+  "type": [
+   "FOURNITURES"
+  ],
+  "procedure": "Procédure Négociée",
+  "descripteurs": [
+   "Informatique (matériel)",
+   "Vidéo, cinéma"
+  ],
+  "cpv": [],
+  "description": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123850",
+  "score": 45,
+  "raisons": [
+   "video",
+   "Rhône / Lyon"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-23"
  }
 ]
