@@ -79,6 +79,39 @@
   "vu_le": "2026-12-08"
  },
  {
+  "id": "boamp-26-124761",
+  "source": "BOAMP",
+  "titre": "Accord-cadre relatif à des prestations de photographies, contenu audiovisuel et captation en direct relatives aux actions de communication de Sytral Mobilités",
+  "acheteur": "Sytral Mobilités - Transport",
+  "lieu": [
+   "69"
+  ],
+  "date_publication": "2026-12-23",
+  "date_limite": "2027-01-25",
+  "type": [
+   "SERVICES"
+  ],
+  "procedure": "Procédure Restreinte",
+  "descripteurs": [
+   "Vidéo, cinéma"
+  ],
+  "cpv": [],
+  "description": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124761",
+  "score": 80,
+  "raisons": [
+   "captation",
+   "video",
+   "audiovisuel",
+   "photographi",
+   "photo",
+   "communication",
+   "Rhône / Lyon"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-24"
+ },
+ {
   "id": "ted-864074-2026",
   "source": "TED",
   "titre": "France – Services photographiques – Marché de prestations de services de réalisation de reportages photographiques de communication et de promotion",
@@ -334,6 +367,35 @@
   "vu_le": "2026-12-14"
  },
  {
+  "id": "boamp-26-124752",
+  "source": "BOAMP",
+  "titre": "Prestations de création et exécution graphique, motion design, conception-rédaction des supports de communication de Sytral Mobilités",
+  "acheteur": "Sytral Mobilités - Transport",
+  "lieu": [
+   "69"
+  ],
+  "date_publication": "2026-12-23",
+  "date_limite": "2027-01-25",
+  "type": [
+   "SERVICES"
+  ],
+  "procedure": "Procédure Ouverte",
+  "descripteurs": [
+   "Publicité, Communication"
+  ],
+  "cpv": [],
+  "description": "",
+  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124752",
+  "score": 64,
+  "raisons": [
+   "motion design",
+   "communication",
+   "Rhône / Lyon"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-24"
+ },
+ {
   "id": "ted-761518-2026",
   "source": "TED",
   "titre": "France – Services de production de films cinématographique et de vidéos et services connexes – Restauration, numérisation et sauvegarde de films cinématographiques et prestations associées",
@@ -461,35 +523,6 @@
   ],
   "exclu": false,
   "vu_le": "2026-11-25"
- },
- {
-  "id": "boamp-26-101414",
-  "source": "BOAMP",
-  "titre": "Prestations de captation, réalisation, diffusion en direct et mise à disposition en replay des séances du conseil municipal et d'événements municipaux",
-  "acheteur": "Mairie d&#039;ivry-sur-seine",
-  "lieu": [
-   "94"
-  ],
-  "date_publication": "2026-10-20",
-  "date_limite": "2026-11-23",
-  "type": [
-   "SERVICES"
-  ],
-  "procedure": "Procédure Ouverte",
-  "descripteurs": [
-   "Audiovisuel"
-  ],
-  "cpv": [],
-  "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101414",
-  "score": 55,
-  "raisons": [
-   "captation",
-   "audiovisuel",
-   "diffusion en direct"
-  ],
-  "exclu": false,
-  "vu_le": "2026-10-20"
  },
  {
   "id": "ted-738035-2026",
@@ -735,35 +768,6 @@
   ],
   "exclu": false,
   "vu_le": "2026-12-21"
- },
- {
-  "id": "boamp-26-104448",
-  "source": "BOAMP",
-  "titre": "Réalisation d'un film documentaire sur l'histoire ferroviaire de la Montagne Bourbonnaise",
-  "acheteur": "Communauté d'Agglomération Vichy Communauté",
-  "lieu": [
-   "03"
-  ],
-  "date_publication": "2026-10-27",
-  "date_limite": "2026-11-23",
-  "type": [
-   "SERVICES"
-  ],
-  "procedure": "Procédure Ouverte",
-  "descripteurs": [
-   "Film"
-  ],
-  "cpv": [],
-  "description": "",
-  "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104448",
-  "score": 50,
-  "raisons": [
-   "film",
-   "film documentaire",
-   "Auvergne-Rhône-Alpes"
-  ],
-  "exclu": false,
-  "vu_le": "2026-10-28"
  },
  {
   "id": "boamp-26-104661",
