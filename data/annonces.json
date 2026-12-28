@@ -304,6 +304,41 @@
   "vu_le": "2026-12-08"
  },
  {
+  "id": "ted-903529-2026",
+  "source": "TED",
+  "titre": "France – Services liés à la production de films cinématographiques ou de vidéos – MARCHE RELATIF AUX PRESTATIONS DE CREATION AUDIOVISUELLE",
+  "acheteur": "SAE P.O.P.B",
+  "lieu": [
+   "FR101",
+   "FR101",
+   "FR101"
+  ],
+  "date_publication": "2026-12-28",
+  "date_limite": "2027-01-28",
+  "type": "Services",
+  "procedure": "cn-standard",
+  "descripteurs": [],
+  "cpv": [
+   "92112000",
+   "92112000",
+   "92112000",
+   "92112000",
+   "92111200",
+   "92111200"
+  ],
+  "description": "Prestations réalisées au profit de l'Accor Arena (SAE POPB)",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/903529-2026",
+  "score": 70,
+  "raisons": [
+   "video",
+   "audiovisuel",
+   "film",
+   "CPV audiovisuel/photo"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-28"
+ },
+ {
   "id": "ted-868862-2026",
   "source": "TED",
   "titre": "France – Services photographiques – Réalisation de reportages et portraits photographiques pour l'Onisep",
@@ -523,41 +558,6 @@
   ],
   "exclu": false,
   "vu_le": "2026-11-25"
- },
- {
-  "id": "ted-739740-2026",
-  "source": "TED",
-  "titre": "France – Production de films et de vidéos à usage pédagogique – RÉALISATION DE DISPOSITIFS NUMÉRIQUES POUR L’EXPOSITION TEMPORAIRE – PACIFIQUE, DE NANTES AU GRAND OCÉAN",
-  "acheteur": "Société publique locale Le Voyage à Nantes",
-  "lieu": [
-   "FRG01",
-   "FRG01",
-   "FRG01",
-   "FRG01",
-   "FRG01"
-  ],
-  "date_publication": "2026-10-26",
-  "date_limite": "2026-11-26",
-  "type": "Services",
-  "procedure": "cn-standard",
-  "descripteurs": [],
-  "cpv": [
-   "92111100",
-   "92111100",
-   "72212520",
-   "92111100",
-   "92111100"
-  ],
-  "description": "Le marché a pour objet la réalisation du film cartographique qui sera diffusé dans la partie introductive de l’exposition Pacifique.",
-  "url": "https://ted.europa.eu/fr/notice/-/detail/739740-2026",
-  "score": 55,
-  "raisons": [
-   "video",
-   "film",
-   "CPV audiovisuel/photo"
-  ],
-  "exclu": false,
-  "vu_le": "2026-10-26"
  },
  {
   "id": "ted-848565-2026",

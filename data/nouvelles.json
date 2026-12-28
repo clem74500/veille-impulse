@@ -1,1 +1,37 @@
-[]
+[
+ {
+  "id": "ted-903529-2026",
+  "source": "TED",
+  "titre": "France – Services liés à la production de films cinématographiques ou de vidéos – MARCHE RELATIF AUX PRESTATIONS DE CREATION AUDIOVISUELLE",
+  "acheteur": "SAE P.O.P.B",
+  "lieu": [
+   "FR101",
+   "FR101",
+   "FR101"
+  ],
+  "date_publication": "2026-12-28",
+  "date_limite": "2027-01-28",
+  "type": "Services",
+  "procedure": "cn-standard",
+  "descripteurs": [],
+  "cpv": [
+   "92112000",
+   "92112000",
+   "92112000",
+   "92112000",
+   "92111200",
+   "92111200"
+  ],
+  "description": "Prestations réalisées au profit de l'Accor Arena (SAE POPB)",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/903529-2026",
+  "score": 70,
+  "raisons": [
+   "video",
+   "audiovisuel",
+   "film",
+   "CPV audiovisuel/photo"
+  ],
+  "exclu": false,
+  "vu_le": "2026-12-28"
+ }
+]
